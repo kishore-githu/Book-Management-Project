@@ -1,0 +1,196 @@
+{
+  "books": [
+    {
+      "id": "2",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Fiction",
+      "publishedYear": 1960,
+      "status": "Issued"
+    },
+    {
+      "id": "3",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopian Fiction",
+      "publishedYear": 1949,
+      "status": "Available"
+    },
+    {
+      "id": "4",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "genre": "Romance",
+      "publishedYear": 1813,
+      "status": "Available"
+    },
+    {
+      "id": "5",
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "genre": "Fiction",
+      "publishedYear": 1951,
+      "status": "Issued"
+    },
+    {
+      "id": "6",
+      "title": "Lord of the Flies",
+      "author": "William Golding",
+      "genre": "Adventure",
+      "publishedYear": 1954,
+      "status": "Available"
+    },
+    {
+      "id": "7",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "publishedYear": 1937,
+      "status": "Available"
+    },
+    {
+      "id": "8",
+      "title": "Brave New World",
+      "author": "Aldous Huxley",
+      "genre": "Dystopian Fiction",
+      "publishedYear": 1932,
+      "status": "Issued"
+    },
+    {
+      "id": "9",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "genre": "Romance",
+      "publishedYear": 1847,
+      "status": "Available"
+    },
+    {
+      "id": "10",
+      "title": "The Adventures of Huckleberry Finn",
+      "author": "Mark Twain",
+      "genre": "Adventure",
+      "publishedYear": 1884,
+      "status": "Available"
+    },
+    {
+      "id": "11",
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "genre": "Romance",
+      "publishedYear": 1847,
+      "status": "Issued"
+    },
+    {
+      "id": "12",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "genre": "Fiction",
+      "publishedYear": 1890,
+      "status": "Available"
+    },
+    {
+      "id": "13",
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "genre": "Dystopian Fiction",
+      "publishedYear": 1953,
+      "status": "Available"
+    },
+    {
+      "id": "14",
+      "title": "Animal Farm",
+      "author": "George Orwell",
+      "genre": "Political Satire",
+      "publishedYear": 1945,
+      "status": "Issued"
+    },
+    {
+      "id": "15",
+      "title": "Of Mice and Men",
+      "author": "John Steinbeck",
+      "genre": "Fiction",
+      "publishedYear": 1937,
+      "status": "Available"
+    },
+    {
+      "id": "16",
+      "title": "The Lord of the Rings",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "publishedYear": 1954,
+      "status": "Available"
+    },
+    {
+      "id": "17",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": "J.K. Rowling",
+      "genre": "Fantasy",
+      "publishedYear": 1997,
+      "status": "Issued"
+    },
+    {
+      "id": "18",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Adventure",
+      "publishedYear": 1988,
+      "status": "Available"
+    },
+    {
+      "id": "19",
+      "title": "One Hundred Years of Solitude",
+      "author": "Gabriel García Márquez",
+      "genre": "Magic Realism",
+      "publishedYear": 1967,
+      "status": "Available"
+    },
+    {
+      "id": "20",
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini",
+      "genre": "Fiction",
+      "publishedYear": 2003,
+      "status": "Issued"
+    },
+    {
+      "id": "21",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "genre": "Psychological Fiction",
+      "publishedYear": 1866,
+      "status": "Available"
+    },
+    {
+      "id": "22",
+      "title": "The Da Vinci Code",
+      "author": "Dan Brown",
+      "genre": "Mystery",
+      "publishedYear": 2003,
+      "status": "Available"
+    },
+    {
+      "id": "09b2",
+      "status": "Available",
+      "publishedYear": 2025,
+      "title": "Appu",
+      "author": "KISHORE",
+      "genre": "Magic Realism"
+    },
+    {
+      "id": "76e1",
+      "status": "Available",
+      "publishedYear": 2025,
+      "title": "Appfnlanfaf",
+      "author": "adasdasdad",
+      "genre": "Adventure"
+    },
+    {
+      "id": "59b0",
+      "status": "Available",
+      "publishedYear": 2025,
+      "title": "asada",
+      "author": "sdasdadad",
+      "genre": "Fiction"
+    }
+  ]
+}
